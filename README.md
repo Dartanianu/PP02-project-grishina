@@ -59,15 +59,15 @@
 python -m venv venv
 ```
 
-## Активируйте окружение:
+#### Активируйте окружение:
 
-### Windows:
+##### Windows:
 
 ```bash
 venv\Scripts\activate
 ```
 
-### Linux/macOS:
+##### Linux/macOS:
 
 ```bash
 source venv/bin/activate
