@@ -181,7 +181,7 @@ class MainWindow(QMainWindow):
     def is_staff(self):
         return self.is_authorized() and self.current_user['name'] in (ROLE_ADMIN, ROLE_MANAGER)
     
-    #  кнопка выхода
+    #кнопка выхода
     def logout(self):
         from app.login_window import LoginPage
         from tech.messages import show_confirm
